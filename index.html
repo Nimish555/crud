@@ -1,0 +1,267 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Profile Page</title>
+  <style>
+  
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(to right, #d9a7c7, #fffcdc);
+      color: #333;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #4a148c;
+    }
+
+    p {
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    hr {
+      margin: 25px auto;
+      width: 70%;
+      border: 0;
+      height: 2px;
+      background: #4a148c;
+    }
+
+    
+    .intro {
+      text-align: center;
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      width: 70%;
+      margin: 20px auto;
+    }
+
+    .intro span {
+      font-weight: bold;
+      color: #1565c0;
+    }
+
+     
+    ul, ol {
+      width: 50%;
+      margin: 15px auto;
+      padding: 15px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    li {
+      padding: 6px;
+      transition: 0.3s;
+    }
+
+    li:hover {
+      background: #f3e5f5;
+      border-radius: 5px;
+       
+    }
+
+  
+    .about {
+      text-align: center;
+    }
+
+    img {
+      border-radius: 50%;
+      border: 4px solid #4a148c;
+      margin: 15px 0;
+      transition: 0.3s;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background: #4a148c;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #7b1fa2;
+    }
+
+    
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 60%;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    caption {
+      font-weight: bold;
+      margin: 10px 0;
+      color: #4a148c;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background: #6a1b9a;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background: #f3e5f5;
+    }
+
+    
+    form {
+      width: 60%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    label {
+      font-weight: bold;
+      color: #4a148c;
+    }
+
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #4a148c;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #7b1fa2;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  
+  <h1>Nimish Chauhan</h1>
+  <p> Hello! 👋 My name is Nimish Chauhan. I am a curious learner and passionate about technology and coding. I enjoy exploring programming concepts, solving problems .
+
+  My future goal is to become a skilled software developer, contribute to  man kind.
+I believe in continuous learning, hard work, and using technology to create something meaningful. 🚀</p>
+  <hr>
+
+ 
+  <div class="intro">
+    <p>Hello, my name is <span>Nimish</span>. Welcome to my creative profile page!</p>
+  </div>
+
+  
+  <h2>My Coding Skills</h2>
+  <ul>
+    <li>Java</li>
+    <li>python</li>
+    <li>web dev</li>
+  </ul>
+
+  <h2>My Future Goals</h2>
+  <ol>
+    <li>Become a skilled software developer</li>
+    <li>Contribute to open-source communities</li>
+    <li>Launch my own startup</li>
+  </ol>
+  <hr>
+
+ 
+  <div class="about">
+    <h2>About Me</h2>
+    <img src="mypic.jpg" alt="My photo" width="200">
+    <br>
+    <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia</a>
+  </div>
+  <hr>
+
+ 
+  <h2>My Weekly Schedule</h2>
+  <table>
+    <caption>Weekly Activities</caption>
+    <tr>
+      <th>Day</th>
+      <th>Activity</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>Study</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>Sports</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>Coding Projects</td>
+    </tr>
+  </table>
+  
+
+  
+  <h2>Contact Me</h2>
+  <form action="#" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <label for="feedback">Feedback:</label>
+    <textarea id="feedback" name="feedback" rows="4"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+  <hr>
+
+  <a href="mail:2468nimshchauhan@gmail.com " style="font-size: larger; color: #dbc9c9; font-weight: 400;">Email id = 2468nimshchauhan@gmail.com  <br>
+    phone no = 9058187376
+  </a>
+
+   
+  
+</body>
+</html>
